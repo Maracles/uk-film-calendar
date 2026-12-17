@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uk-film-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:📺 UK Film – Streaming premieres
+X-WR-CALNAME:📺 UK Film – Streaming premieres
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:rec7W2YD4ulLn6H7a@uk-film-calendar
+DTSTAMP:20261216T224443Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:📺 The Further Mis-Adventures of Cliff Booth – Netflix UK
+DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere.\n\nThe
+  Further Mis-Adventures of Cliff Booth (2026)\, dir. David Fincher\, writt
+ en by Quentin Tarantino. Brad Pitt returns as Cliff Booth\, now a Hollywoo
+ d fixer\, eight years after Once Upon a Time in... Hollywood. 141 min.\nSt
+ reaming on Netflix UK.\n\nVia: Netflix\nStatus: Confirmed (Exact day)\nSou
+ rce: https://www.themoviedb.org/movie/1457866/releases
+URL:https://www.themoviedb.org/movie/1457866/releases
+END:VEVENT
+END:VCALENDAR

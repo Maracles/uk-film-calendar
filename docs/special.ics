@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uk-film-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:🎟️ UK Film – Special screenings
+X-WR-CALNAME:🎟️ UK Film – Special screenings
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:recUuq8tP48KTCEcS@uk-film-calendar
+DTSTAMP:20261216T221613Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:🎟️ Club Kid – Picturehouse previews
+DESCRIPTION:Your note: Independent film with rave Cannes reviews\n\nClub Ki
+ d (2026)\, dir. Jordan Firstman. A hard-partying NYC club promoter suddenl
+ y has to look after the 10-year-old son he never knew he had. A24\, 122 mi
+ n\, 15.\nPicturehouse preview screenings ahead of the 8 Jan release. Not y
+ et confirmed: no showtimes listed when last checked.\n\nWhere: Picturehous
+ e Central\nVia: Picturehouse\nStatus: Expected (Exact day)\nSource: https:
+ //www.picturehouses.com/movie-details/000/HO00018988/club-kid-preview
+URL:https://www.picturehouses.com/movie-details/000/HO00018988/club-kid-pre
+ view
+END:VEVENT
+END:VCALENDAR

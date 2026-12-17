@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uk-film-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:⏰ UK Film – Ticket alerts
+X-WR-CALNAME:⏰ UK Film – Ticket alerts
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:rechZJEOE2vnDKI6s@uk-film-calendar
+DTSTAMP:20261216T222302Z
+DTSTART:20261217T090000Z
+DTEND:20261217T093000Z
+SUMMARY:⏰ TEST – tickets on sale tomorrow 12:00 – Club Kid previews\,
+  Picturehouse Central
+DESCRIPTION:TEST ALERT – not a real ticket sale.\n\nClub Kid (2026)\, dir
+ . Jordan Firstman. Checking that ticket alerts reach Morgen.\n\nWhere: Pic
+ turehouse Central\nStatus: Expected (Exact day)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏰ TEST – tickets on sale tomorrow 12:00 – Club Kid previe
+ ws\, Picturehouse Central
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

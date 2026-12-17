@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uk-film-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:🎬 UK Film – Nationwide releases
+X-WR-CALNAME:🎬 UK Film – Nationwide releases
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:rec9A9IyqJUXtcNpm@uk-film-calendar
+DTSTAMP:20261216T221613Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Club Kid – UK release
+DESCRIPTION:Your note: Independent film with rave Cannes reviews\n\nClub Ki
+ d (2026)\, dir. Jordan Firstman. A hard-partying NYC club promoter suddenl
+ y has to look after the 10-year-old son he never knew he had. With Cara De
+ levingne and Diego Calva. A24\, 122 min\, 15.\nUK cinemas nationwide (300+
+  screens).\n\nVia: A24 (UK cinemas\, 300+ locations)\nFormat: Standard\nSt
+ atus: Confirmed (Exact day)\nSource: https://filmdistributorsassociation.c
+ om/release-schedule/past-present-and-future-releases/?showYear=2027&showMo
+ nth=January
+URL:https://filmdistributorsassociation.com/release-schedule/past-present-a
+ nd-future-releases/?showYear=2027&showMonth=January
+END:VEVENT
+BEGIN:VEVENT
+UID:recBnNa3kyRHWouQT@uk-film-calendar
+DTSTAMP:20261216T224443Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Further Mis-Adventures of Cliff Booth – UK IMAX release
+DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere (cinema
+  date added for completeness).\n\nThe Further Mis-Adventures of Cliff Boot
+ h (2026)\, dir. David Fincher\, written by Quentin Tarantino. Brad Pitt as
+  Cliff Booth\, eight years after Once Upon a Time in... Hollywood.\nIMAX-o
+ nly two-week UK run at 24 venues incl. BFI IMAX.\n\nWhere: BFI IMAX\nVia: 
+ Netflix (IMAX-only cinema run)\nFormat: IMAX laser\nStatus: Confirmed (Exa
+ ct day)\nSource: https://energyradio.uk/cliff-booth-imax-tickets-netflix/
+URL:https://energyradio.uk/cliff-booth-imax-tickets-netflix/
+END:VEVENT
+BEGIN:VEVENT
+UID:recbeESg4PyyHsfSY@uk-film-calendar
+DTSTAMP:20261216T230907Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Entertainment System Is Down – UK release (date TBC)
+DESCRIPTION:Your note: Ruben Ostlund new film (The Square\, Triangle of Sad
+ ness)\n\nThe Entertainment System Is Down\, dir. Ruben Östlund. Passenger
+ s on a long-haul flight face the horror of boredom when the in-flight ente
+ rtainment fails. With Keanu Reeves and Kirsten Dunst.\nPLACEHOLDER DATE 
+ – UK release not announced yet. Aiming for a Cannes 2027 premiere.\n\nSt
+ atus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recg4JEWSRPzdx5GA@uk-film-calendar
+DTSTAMP:20261216T230907Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Straight Circle – UK release
+DESCRIPTION:Your note: Oscar Hudson new film\n\nStraight Circle (2025)\, di
+ r. Oscar Hudson. Two enemy soldiers on a remote desert border forget which
+  side is which. With Elliott and Luke Tittensor and Neil Maskell. 108 min.
+ \nUK cinemas (Miracle/Obscured).\n\nVia: Miracle/Obscured\nStatus: Confirm
+ ed (Exact day)\nSource: https://filmdistributorsassociation.com/release-sc
+ hedule/past-present-and-future-releases/?showYear=2027&showMonth=January
+URL:https://filmdistributorsassociation.com/release-schedule/past-present-a
+ nd-future-releases/?showYear=2027&showMonth=January
+END:VEVENT
+BEGIN:VEVENT
+UID:recw0SYIinfiScKAD@uk-film-calendar
+DTSTAMP:20261216T230907Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 What Happens at Night – UK release (date TBC)
+DESCRIPTION:Your note: New Scorcese film with Leo and J-Law.\n\nWhat Happen
+ s at Night\, dir. Martin Scorsese. An American couple stranded in an eerie
+  snowbound European hotel while trying to adopt a child. With Leonardo DiC
+ aprio\, Jennifer Lawrence and Mads Mikkelsen. Apple.\nPLACEHOLDER DATE –
+  2027 release expected\, not announced yet.\n\nVia: Apple (cinema and/or A
+ pple TV TBC)\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+END:VCALENDAR

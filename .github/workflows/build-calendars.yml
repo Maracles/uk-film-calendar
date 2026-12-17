@@ -1,0 +1,40 @@
+name: Build calendars
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour, at 17 past
+  workflow_dispatch:        # "Run workflow" button for an immediate rebuild
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-calendars
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate .ics feeds from Airtable
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python generate_ics.py --out docs
+
+      - name: Commit changed feeds
+        run: |
+          if git diff --quiet -- docs; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "calendar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Update calendar feeds"
+          git push
