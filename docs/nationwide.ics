@@ -27,6 +27,18 @@ URL:https://filmdistributorsassociation.com/release-schedule/past-present-a
  nd-future-releases/?showYear=2027&showMonth=January
 END:VEVENT
 BEGIN:VEVENT
+UID:recB8Pzl37NRDZLC2@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Origin of the World – UK release (date TBC)
+DESCRIPTION:Your note: Brady Corbet new film\n\nThe Origin of the World\, d
+ ir. Brady Corbet. 150 years of American mysticism and the occult. Michael 
+ Fassbender\, Cate Blanchett\, Selena Gomez.\nPLACEHOLDER DATE – still fi
+ lming\, could be 2028.\n\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
 UID:recBnNa3kyRHWouQT@uk-film-calendar
 DTSTAMP:20261216T224443Z
 DTSTART;VALUE=DATE:20261125
@@ -41,6 +53,57 @@ DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere (cinema
  Netflix (IMAX-only cinema run)\nFormat: IMAX laser\nStatus: Confirmed (Exa
  ct day)\nSource: https://energyradio.uk/cliff-booth-imax-tickets-netflix/
 URL:https://energyradio.uk/cliff-booth-imax-tickets-netflix/
+END:VEVENT
+BEGIN:VEVENT
+UID:recFx70Jq1oPCxJkB@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Somewhere Out There – UK release (date TBC)
+DESCRIPTION:Your note: New Alexander Payne\n\nSomewhere Out There\, dir. Al
+ exander Payne. Danish-language: a lifelong friendship fractures late in li
+ fe. Renate Reinsve.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only (pla
+ ceholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recQalbiVfUSktx5T@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Slayground – UK release
+DESCRIPTION:Your note: New Jeremy Saulnier\n\nSlayground\, dir. Jeremy Saul
+ nier. A scare-actor wakes in a haunted attraction among his dead co-worker
+ s with no memory of what happened. Cory Michael Smith\, Chase Sui Wonders\
+ , Sophie Wilde. 130 min. A24.\n\nVia: A24\nStatus: Confirmed (Exact day)\n
+ Source: FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:recRX4zmz6mKgBU9B@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 King Snake – UK release (date TBC)
+DESCRIPTION:Your note: Jeff Nichols new one – Mud\, Loving\, Midnight Spe
+ cial\n\nKing Snake\, dir. Jeff Nichols. A young couple inherit an Arkansas
+  farm haunted by its legacy. Margaret Qualley\, Drew Starkey\, Michael Sha
+ nnon.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only (placeholder 1 Dec
+ ))
+END:VEVENT
+BEGIN:VEVENT
+UID:recSCMnitJNyTX6Cu@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Ally – UK release (date TBC)
+DESCRIPTION:Your note: New Bong Joon Ho\n\nAlly\, dir. Bong Joon Ho. Animat
+ ed: a squid who dreams of starring in a wildlife documentary. Voices incl.
+  Ayo Edebiri\, Werner Herzog.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year
+  only (placeholder 1 Dec))
 END:VEVENT
 BEGIN:VEVENT
 UID:reca3bwrmRjvpxuBo@uk-film-calendar
@@ -71,6 +134,20 @@ DESCRIPTION:Your note: Ruben Ostlund new film (The Square\, Triangle of Sad
  atus: Expected (Year only (placeholder 1 Dec))
 END:VEVENT
 BEGIN:VEVENT
+UID:reccR8lCFggnYnhE9@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Panic Carefully – UK release
+DESCRIPTION:Your note: Eat the rich film by Sam Esmail\n\nPanic Carefully\,
+  dir. Sam Esmail. The FBI race to stop a horse-masked cyberterrorist targe
+ ting the elites. Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen\, Edd
+ ie Redmayne.\nUK date expected (one source).\n\nStatus: Expected (Exact da
+ y)\nSource: FDA schedule
+URL:FDA schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:recg4JEWSRPzdx5GA@uk-film-calendar
 DTSTAMP:20261216T230907Z
 DTSTART;VALUE=DATE:20270115
@@ -87,6 +164,61 @@ URL:https://filmdistributorsassociation.com/release-schedule/past-present-a
  nd-future-releases/?showYear=2027&showMonth=January
 END:VEVENT
 BEGIN:VEVENT
+UID:rech9dMxcvvoiXbNG@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Great Beyond – UK release
+DESCRIPTION:Your note: JJ Abrams\n\nThe Great Beyond\, dir. J.J. Abrams. A 
+ fantasy novelist discovers the world he created is real. Glen Powell\, Jen
+ na Ortega\, Emma Mackey\, Samuel L. Jackson.\n\nStatus: Confirmed (Exact d
+ ay)\nSource: FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:recloou1qmVUgtGO0@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Compassionate Release – UK release
+DESCRIPTION:Your note: Christopher McQ / Denzel Washington gritty flick\n\n
+ Compassionate Release\, dir. Christopher McQuarrie. A dying ex-detective\,
+  released from prison\, returns to the family he left – and his past fol
+ lows. Denzel Washington\, Teyonah Parris.\nUK date expected (one source).\
+ n\nStatus: Expected (Exact day)\nSource: FDA schedule (as 'Unt. Denzel Was
+ hington Christopher McQuarrie Thriller')
+URL:FDA schedule (as 'Unt. Denzel Washington Christopher McQuarrie Thriller
+ ')
+END:VEVENT
+BEGIN:VEVENT
+UID:recuzq7tG2sg8rUU0@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Anything but Ghosts – UK release
+DESCRIPTION:Your note: Second film from Backrooms director Curry Barker\n\n
+ Anything but Ghosts\, dir. Curry Barker. Wannabe ghosthunters get in way o
+ ver their heads. Aaron Paul\, Bryce Dallas Howard.\nUK date expected (one 
+ source).\n\nStatus: Expected (Exact day)\nSource: FDA schedule
+URL:FDA schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:recvVT0Z2G7sgxVUV@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Bookie & the Bruiser – UK release (date TBC)
+DESCRIPTION:Your note: New Zahler – Bone Tomahawk\, Brawl\, Dragged Acros
+ s Concrete\n\nThe Bookie & the Bruiser\, dir. S. Craig Zahler. 1959 New Yo
+ rk: a bookmaker and an enforcer caught between the Irish gang and the Mafi
+ a. Vince Vaughn\, Theo James. 150 min.\nPLACEHOLDER DATE.\n\nStatus: Expec
+ ted (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
 UID:recw0SYIinfiScKAD@uk-film-calendar
 DTSTAMP:20261216T230907Z
 DTSTART;VALUE=DATE:20271201
@@ -99,5 +231,17 @@ DESCRIPTION:Your note: New Scorcese film with Leo and J-Law.\n\nWhat Happen
  aprio\, Jennifer Lawrence and Mads Mikkelsen. Apple.\nPLACEHOLDER DATE –
   2027 release expected\, not announced yet.\n\nVia: Apple (cinema and/or A
  pple TV TBC)\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recyJBUPMEastLDii@uk-film-calendar
+DTSTAMP:20261217T070530Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Gold Mountain – UK release (date TBC)
+DESCRIPTION:Your note: New Ang Lee film\n\nGold Mountain\, dir. Ang Lee. Tw
+ o orphaned Chinese-American immigrants at the end of the Gold Rush. Zhang 
+ Ziyi\, Fala Chen.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only (place
+ holder 1 Dec))
 END:VEVENT
 END:VCALENDAR
