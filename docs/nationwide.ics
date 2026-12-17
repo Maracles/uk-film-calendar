@@ -43,6 +43,20 @@ DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere (cinema
 URL:https://energyradio.uk/cliff-booth-imax-tickets-netflix/
 END:VEVENT
 BEGIN:VEVENT
+UID:reca3bwrmRjvpxuBo@uk-film-calendar
+DTSTAMP:20261217T065559Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Sacrifice (working title\, Chazelle) – UK release (date TBC)
+DESCRIPTION:Your note: New Damien Chazelle film – no official title yet (
+ also called UPP).\n\nSacrifice (working title)\, dir. Damien Chazelle. 194
+ 0s prison drama: warden Daniel Craig vs defiant inmate Cillian Murphy. Wit
+ h Michelle Williams. Music by Justin Hurwitz. Paramount.\nPLACEHOLDER DATE
+  – no UK release announced. Letterboxd lists 11 May 2027\, unconfirmed.\
+ n\nVia: Paramount\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
 UID:recbeESg4PyyHsfSY@uk-film-calendar
 DTSTAMP:20261216T230907Z
 DTSTART;VALUE=DATE:20271201
