@@ -9,6 +9,20 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:recaoaNLMNtSm0Grh@uk-film-calendar
+DTSTAMP:20261219T200310Z
+DTSTART:20261219T201400Z
+DTEND:20261219T204400Z
+SUMMARY:⏰ TEST 2 – reminder check (not a real ticket sale)
+DESCRIPTION:TEST ALERT – not a real ticket sale.\n\nIf you got a notifica
+ tion at 20:14\, ticket alerts work.\n\nStatus: Expected
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏰ TEST 2 – reminder check (not a real ticket sale)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rechZJEOE2vnDKI6s@uk-film-calendar
 DTSTAMP:20261216T222302Z
 DTSTART:20261217T072500Z
