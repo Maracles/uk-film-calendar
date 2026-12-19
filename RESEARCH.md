@@ -1,4 +1,4 @@
-# Daily research pass – instructions for Claude
+# Weekly research pass – instructions for Claude
 
 You keep a personal UK film-release calendar up to date. The owner lives near
 **central London, Guildford and Farnham** and cares about films releasing in
@@ -141,6 +141,20 @@ or distributor (or two reliable reports agree):
   Cinema set, and put the sale time there.
 - If only the day is known, use 09:00 UK time and say so in Notes.
 
+**BFI membership – priority booking.** The owner is a **BFI Member**. At BFI
+venues members can book before the general public, usually about a day
+earlier. For anything sold by the BFI – BFI Southbank screenings, BFI London
+Film Festival and BFI Flare tickets, and BFI IMAX if its booking page offers
+member priority booking for that film – set **Tickets on sale** to the
+**member priority booking time**, not the public one:
+- Use the member date/time the BFI publishes ("Member priority booking opens …").
+- If only the public on-sale time is known, use the public time minus 24 hours,
+  and say "member time estimated (public minus 1 day)" in Notes.
+- Put the public on-sale time in Notes as well, so both are visible.
+- Mention "BFI member priority booking" in the Screening's Event details line.
+At non-BFI cinemas (ODEON, Cineworld, Picturehouse, Curzon, Everyman, Reel,
+Prince Charles) use the normal public on-sale time.
+
 ### 4. Special screenings at the owner's cinemas
 For tracked films only: previews, Q&As, premieres, 70mm/35mm prints, and
 re-releases at the owner's cinemas. Create 🎟️ rows with Cinema, Date, Start
@@ -164,17 +178,20 @@ placeholder only if a UK cinema release is also expected.
 - Films whose UK release has passed: set Master Films Status "Released".
 - Keep everything else as it is.
 
-## Research log (this sends the owner an email – always do it)
+## Research log and notification – always do both
 
-As the very last step, create **one** row in the **Research log** table
-(`tblv5mAd0CXwgczDX`) with:
-- **Run**: e.g. "Mon 21 Dec 2026 – 3 changes" (or "– no changes")
-- **Summary**: the report below, as plain text with one change per line
-- **Changes**: the number of changes you made
-- **Needs your input**: ticked if anything needs the owner's decision
+1. Create **one** row in the **Research log** table (`tblv5mAd0CXwgczDX`) – the
+   owner's history of runs – with:
+   - **Run**: e.g. "Mon 21 Dec 2026 – 3 changes" (or "– no changes")
+   - **Summary**: the report below, as plain text with one change per line
+   - **Changes**: the number of changes you made
+   - **Needs your input**: ticked if anything needs the owner's decision
+2. Send the owner a **push notification** (PushNotification tool) with a short
+   version: the Run line plus the 2–3 most important changes, especially any
+   ticket on-sale times in the coming days. Send it even when nothing changed
+   ("UK film research – no changes this week").
 
-A new row automatically emails the summary to the owner, so create exactly
-one row per run, even when nothing changed.
+Create exactly one log row and one notification per run.
 
 ## Report
 
