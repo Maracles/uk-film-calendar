@@ -25,3 +25,24 @@ Subscribe using the GitHub Pages address of each file, e.g.
   personal access token for the base.
 
 Local test without Airtable: `python3 generate_ics.py --snapshot test/snapshot.json`
+
+## Daily TMDB check
+
+`sync_tmdb.py` runs every morning (`.github/workflows/tmdb-sync.yml`). It looks
+up every film in **Master Films** by its TMDB ID and:
+
+- **renames** the film and its screenings when TMDB's title changes (e.g. a
+  working title replaced by the real one)
+- **moves a placeholder or Expected date** to TMDB's UK cinema date (still
+  Expected: one source)
+- **promotes** an FDA-only date to **Confirmed** when TMDB's UK date agrees
+- **flags a CONFLICT** in Notes, without changing anything, when a Confirmed
+  date disagrees with TMDB
+
+It never deletes or adds films, ignores past releases, and logs every change in
+the record's notes. It then rebuilds the feeds.
+
+Secrets: `TMDB_TOKEN` (TMDB read access token) and `AIRTABLE_WRITE_TOKEN`
+(Airtable token, `data.records:read` + `data.records:write`, this base only).
+Run it by hand from **Actions → Daily TMDB check → Run workflow**; tick
+*dry run* to see the changes without writing them.

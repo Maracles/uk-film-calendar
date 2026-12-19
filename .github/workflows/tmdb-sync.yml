@@ -1,0 +1,51 @@
+name: Daily TMDB check
+
+# Once a day: update titles and UK release dates in Airtable from TMDB,
+# then rebuild the calendar feeds straight away.
+on:
+  schedule:
+    - cron: "41 5 * * *"   # 05:41 UTC daily
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only report changes, write nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-calendars
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check TMDB and update Airtable
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          AIRTABLE_WRITE_TOKEN: ${{ secrets.AIRTABLE_WRITE_TOKEN }}
+        run: python sync_tmdb.py ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Rebuild calendar feeds
+        if: ${{ !inputs.dry_run }}
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python generate_ics.py --out docs
+
+      - name: Commit changed feeds
+        if: ${{ !inputs.dry_run }}
+        run: |
+          if git diff --quiet -- docs; then echo "No changes."; exit 0; fi
+          git config user.name "calendar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Update calendar feeds after TMDB check"
+          git push
