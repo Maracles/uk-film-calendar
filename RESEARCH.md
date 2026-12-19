@@ -12,13 +12,23 @@ Work through the steps below, then finish with the report described at the end.
 
 - **Airtable connector** – base `appxzar1LStw682TD` ("UK Film Releases").
 - **Web search / fetch** for news, distributor and cinema pages.
-- **FDA release schedule** (UK, data from Comscore). Read it with the script in
-  this repo, not by fetching the page yourself:
-  `python3 fda_schedule.py --ahead 12 --find "title one" "title two"`
-  (prints JSON: date, title, distributor, director, locations). Untitled films
-  appear as e.g. "Unt. Denzel Washington Christopher McQuarrie Thriller Film".
-- **TMDB** public pages, no login: `https://www.themoviedb.org/movie/<TMDB ID>/releases`
-  lists release dates by country (United Kingdom = GB).
+- **Reference data in this repo, refreshed every morning by a GitHub job**
+  (the FDA and TMDB websites are blocked from this cloud environment – don't
+  try to fetch them, read these files instead):
+  - `data/fda.json` – the FDA UK release schedule (data from Comscore) for the
+    next 18 months: a list of `{date, title, distributor, director, locations}`.
+    Search it by title (case-insensitive, ignore punctuation). Untitled films
+    appear as e.g. "Unt. Denzel Washington Christopher McQuarrie Thriller Film"
+    or "An Untitled Event Film Directed By Daniels".
+  - `data/tmdb.json` – TMDB release dates for every film already in Master
+    Films, keyed by TMDB ID: `release_dates.GB` / `release_dates.US`, each a list
+    of `{date, type, note}` (type: premiere, limited, theatrical, digital…).
+    GB theatrical = UK cinema date; GB digital = UK streaming/VOD date.
+  - Check the `checked` date at the top of tmdb.json; if it is more than 3 days
+    old, say so in the report.
+- For films not yet in Master Films (new My Films rows), there is no TMDB data:
+  identify them with web search, note "TMDB ID: to be added" in Claude notes
+  and leave TMDB ID empty – the owner's local Claude session fills it in.
 
 ## The rules that matter most
 
@@ -102,14 +112,14 @@ For each My Films row with an empty Claude status:
 - If a Master Films row with the same TMDB ID exists, just link it and add
   "My Films" to Sources. Otherwise create the Master Films row (all fields you
   can fill, Poster from TMDB `https://image.tmdb.org/t/p/w500/...`).
-- Find its UK dates (FDA script, TMDB GB, distributor, news) and create the
+- Find its UK dates (data/fda.json, distributor, news) and create the
   Screenings row(s) per the rules above. No date → placeholder.
 - Set Matched film and a short Claude status, e.g. "Matched – UK 9 Apr 2027
   expected (FDA only)".
 
 ### 2. Check every upcoming date that isn't Confirmed
 For every Screenings row dated today or later with Status Expected or a
-placeholder: run the FDA script for all those titles in one go, check TMDB GB
+placeholder: look the titles up in data/fda.json and data/tmdb.json (GB)
 and the distributor/news, and apply the two-source rule. When a placeholder
 gets a real date: update Date, Date precision, remove "(date TBC)", update the
 event line in Event details. For working titles (TITLE WATCH), look for an
@@ -153,6 +163,18 @@ placeholder only if a UK cinema release is also expected.
 ### 7. Housekeeping
 - Films whose UK release has passed: set Master Films Status "Released".
 - Keep everything else as it is.
+
+## Research log (this sends the owner an email – always do it)
+
+As the very last step, create **one** row in the **Research log** table
+(`tblv5mAd0CXwgczDX`) with:
+- **Run**: e.g. "Mon 21 Dec 2026 – 3 changes" (or "– no changes")
+- **Summary**: the report below, as plain text with one change per line
+- **Changes**: the number of changes you made
+- **Needs your input**: ticked if anything needs the owner's decision
+
+A new row automatically emails the summary to the owner, so create exactly
+one row per run, even when nothing changed.
 
 ## Report
 

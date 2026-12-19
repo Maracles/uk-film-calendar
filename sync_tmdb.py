@@ -34,6 +34,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -44,6 +45,7 @@ SCREENINGS_TABLE = "Screenings"
 NATIONWIDE = "🎬 Nationwide release"
 EXACT_DAY = "Exact day"
 TODAY = dt.date.today()
+EXPORT: dict[str, dict] = {}  # TMDB release data per film, for the cloud research task
 STAMP = f"[{TODAY.isoformat()} TMDB sync]"
 
 
@@ -118,7 +120,8 @@ def plain_title(title: str) -> str:
 
 
 def norm(title: str) -> str:
-    t = plain_title(title).casefold().replace("&", "and")
+    t = unicodedata.normalize("NFKD", plain_title(title)).encode("ascii", "ignore").decode()
+    t = t.casefold().replace("&", "and")
     return re.sub(r"[^0-9a-z]+", "", t)
 
 
@@ -164,12 +167,21 @@ def plan(films: list[dict], screenings: list[dict], tmdb_token: str):
         if movie is None:
             log.append(f"⚠️ {title}: TMDB ID {tmdb_id} not found")
             continue
+        EXPORT[str(tmdb_id)] = {
+            "airtable_title": title, "tmdb_title": movie.get("title"),
+            "release_dates": {c["iso_3166_1"]: [
+                {"date": r["release_date"][:10], "type": {1: "premiere", 2: "limited", 3: "theatrical",
+                 4: "digital", 5: "physical", 6: "tv"}.get(r["type"], r["type"]), "note": r.get("note", "")}
+                for r in c["release_dates"]]
+                for c in movie.get("release_dates", {}).get("results", []) if c["iso_3166_1"] in ("GB", "US")},
+        }
         fu = film_up.setdefault(film["id"], {})
         fu["Last checked"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
         # ---- title
         new_title = movie.get("title") or ""
-        if new_title and norm(new_title) != norm(title):
+        # never replace a name with a placeholder like "Untitled Daniels Event Film"
+        if new_title and not new_title.lower().startswith("untitled") and norm(new_title) != norm(title):
             old = plain_title(title)
             fu["Title"] = new_title
             fu["Claude notes"] = add_note(f.get("Claude notes"), f"Title changed on TMDB: '{title}' → '{new_title}'.")
@@ -236,6 +248,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--films", help="Master Films snapshot JSON (implies --dry-run)")
     ap.add_argument("--screenings", help="Screenings snapshot JSON (implies --dry-run)")
+    ap.add_argument("--export", help="also write each film's GB/US TMDB release dates to this JSON file")
     args = ap.parse_args()
 
     tmdb_token = os.environ.get("TMDB_TOKEN") or sys.exit("Set TMDB_TOKEN")
@@ -249,6 +262,11 @@ def main() -> None:
         screenings = airtable_all(SCREENINGS_TABLE, at_token)
 
     film_up, scr_up, log = plan(films, screenings, tmdb_token)
+    if args.export:
+        Path(args.export).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.export).write_text(json.dumps(
+            {"checked": TODAY.isoformat(), "films": dict(sorted(EXPORT.items()))},
+            ensure_ascii=False, indent=1) + "\n")
     print(f"Checked {len(film_up)} films on TMDB; {len(scr_up)} screenings to update.")
     print("\n".join(log) if log else "No title or date changes.")
     if args.dry_run:

@@ -32,7 +32,13 @@ jobs:
         env:
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
           AIRTABLE_WRITE_TOKEN: ${{ secrets.AIRTABLE_WRITE_TOKEN }}
-        run: python sync_tmdb.py ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python sync_tmdb.py --export data/tmdb.json ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Save the FDA schedule for the research task
+        if: ${{ !inputs.dry_run }}
+        run: |
+          python fda_schedule.py --ahead 18 > data/fda.new.json && mv data/fda.new.json data/fda.json \
+            || { rm -f data/fda.new.json; echo "FDA schedule could not be read today; keeping the previous copy."; }
 
       - name: Rebuild calendar feeds
         if: ${{ !inputs.dry_run }}
@@ -43,9 +49,10 @@ jobs:
       - name: Commit changed feeds
         if: ${{ !inputs.dry_run }}
         run: |
-          if git diff --quiet -- docs; then echo "No changes."; exit 0; fi
+          git add -N data 2>/dev/null || true
+          if git diff --quiet -- docs data; then echo "No changes."; exit 0; fi
           git config user.name "calendar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
-          git commit -m "Update calendar feeds after TMDB check"
+          git add docs data
+          git commit -m "Update feeds and reference data after TMDB check"
           git push
