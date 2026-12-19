@@ -9,6 +9,32 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:rec087di0HZh3tsPz@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Resurrection of the Christ: Part One – UK release
+DESCRIPTION:Your note: Mel Gibson's sequel to the Passion of the Christ.\n\
+ nThe Resurrection of the Christ: Part One\, dir. Mel Gibson. Jaakko Ohtone
+ n\, Mariela Garriga. Lionsgate UK.\nUK cinemas – date confirmed.\n\nVia:
+  Lionsgate UK\nStatus: Confirmed (Exact day)\nSource: FDA schedule + TMDB 
+ GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:rec1v21Hv9cLkjwyz@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Poor Clare – UK release (date TBC)
+DESCRIPTION:Your note: New one from David Lowery\, no story disclosed yet.\
+ n\nPoor Clare\, dir. David Lowery. The story of St Clare of Assisi. Noémi
+ e Merlant\, Isabella Rossellini.\nPLACEHOLDER DATE.\n\nStatus: Expected (Y
+ ear only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
 UID:rec9A9IyqJUXtcNpm@uk-film-calendar
 DTSTAMP:20261216T221613Z
 DTSTART;VALUE=DATE:20270108
@@ -55,6 +81,31 @@ DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere (cinema
 URL:https://energyradio.uk/cliff-booth-imax-tickets-netflix/
 END:VEVENT
 BEGIN:VEVENT
+UID:recDWqBxn1Qs7C2aK@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Deep Cuts – UK release (date TBC)
+DESCRIPTION:Your note: Music focused story set in the early 2000's\n\nDeep 
+ Cuts\, dir. Sean Durkin. Cailee Spaeny\, Drew Starkey.\nPLACEHOLDER DATE.\
+ n\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recFncRXpG3c5gCSu@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Ocean's prequel (untitled) – UK release
+DESCRIPTION:Your note: Bradley Cooper directed Ocean's Eleven prequel\n\nUn
+ titled Ocean's prequel\, dir. Bradley Cooper. Danny Ocean's parents pull o
+ ff a heist at the 1962 Monaco Grand Prix. Margot Robbie\, Bradley Cooper. 
+ Warner Bros.\nUK date expected (one source).\n\nVia: Warner Bros.\nStatus:
+  Expected (Exact day)\nSource: FDA schedule
+URL:FDA schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:recFx70Jq1oPCxJkB@uk-film-calendar
 DTSTAMP:20261217T070530Z
 DTSTART;VALUE=DATE:20271201
@@ -65,6 +116,32 @@ DESCRIPTION:Your note: New Alexander Payne\n\nSomewhere Out There\, dir. Al
  exander Payne. Danish-language: a lifelong friendship fractures late in li
  fe. Renate Reinsve.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only (pla
  ceholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recKzbOpsPJtKDomA@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Vāranāsi – UK release (date TBC)
+DESCRIPTION:Your note: S. S. Rajamouli new film.\n\nVāranāsi\, dir. S. S.
+  Rajamouli. An asteroid threatens ancient Varanasi across multiple timelin
+ es. Mahesh Babu\, Priyanka Chopra Jonas.\nPLACEHOLDER DATE – India 12 Au
+ g 2027\; UK likely the same week.\n\nStatus: Expected (Year only (placehol
+ der 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recO6e8PXsojqRLvK@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Alone at Dawn – UK release
+DESCRIPTION:Your note: Ron Howard directed\, Adam Driver starring war film 
+ set in Afghanistan\n\nAlone at Dawn\, dir. Ron Howard. Adam Driver\, Anne 
+ Hathaway. Amazon MGM.\nUK date expected (one source).\n\nVia: Amazon MGM S
+ tudios\nStatus: Expected (Exact day)\nSource: FDA schedule
+URL:FDA schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:recQalbiVfUSktx5T@uk-film-calendar
@@ -106,6 +183,71 @@ DESCRIPTION:Your note: New Bong Joon Ho\n\nAlly\, dir. Bong Joon Ho. Animat
   only (placeholder 1 Dec))
 END:VEVENT
 BEGIN:VEVENT
+UID:recSlms2sIeS2M8Z5@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Debut – UK release
+DESCRIPTION:The Debut\, dir. Jesse Eisenberg. A shy housewife cast in a bit
+  part at a community theatre turns zealous method actor. Julianne Moore\, 
+ Paul Giamatti\, Halle Bailey. Lionsgate UK.\nUK cinemas – date confirmed
+ .\n\nVia: Lionsgate UK\nStatus: Confirmed (Exact day)\nSource: FDA schedul
+ e + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:recV7zvOwANsAPOZX@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Lizard Music – UK release
+DESCRIPTION:Your note: Benny Safdie\, Dwayne Johnson film about lizard musi
+ cians and a man with an elderly chicken.\n\nLizard Music\, dir. Benny Safd
+ ie. Theo Clark Leber\, Dwayne Johnson\, Regina Hall. Amazon MGM.\nUK cinem
+ as – date confirmed.\n\nVia: Amazon MGM Studios\nStatus: Confirmed (Exac
+ t day)\nSource: FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:recVNSiAYcTuLnYVY@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 My Darling California – UK release (date TBC)
+DESCRIPTION:Your note: Great cast including Chastain\, Chris Pine and Mikey
+  Madison – darkly comic thriller.\n\nMy Darling California\, dir. Elijah
+  Bynum. Chris Evans\, Mikey Madison\, Jessica Chastain.\nPLACEHOLDER DATE.
+ \n\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recZOhjk8Jw7fEuS0@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Kockroach – UK release (date TBC)
+DESCRIPTION:Your note: Directed by helmer behind Captain Fantastic – star
+ s Chris Hemsworth and Taron Egerton. A cockroach wakes up as a man in NY a
+ nd climbs the criminal underworld.\n\nKockroach\, dir. Matt Ross. Zazie Be
+ etz.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only (placeholder 1 Dec)
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:recZYer1UjORys0Dy@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 They Know – UK release (date TBC)
+DESCRIPTION:Your note: Bill Hader directed film which has been rated extrem
+ ely highly in previews.\n\nThey Know\, dir. Bill Hader. Bill Hader\, Linda
+  Cardellini.\nPLACEHOLDER DATE – US 16 Apr 2027.\n\nStatus: Expected (Ye
+ ar only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
 UID:reca3bwrmRjvpxuBo@uk-film-calendar
 DTSTAMP:20261217T065559Z
 DTSTART;VALUE=DATE:20271201
@@ -118,6 +260,19 @@ DESCRIPTION:Your note: New Damien Chazelle film – no official title yet (
  h Michelle Williams. Music by Justin Hurwitz. Paramount.\nPLACEHOLDER DATE
   – no UK release announced. Letterboxd lists 11 May 2027\, unconfirmed.\
  n\nVia: Paramount\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:reca90iOJ0km1Z8Pn@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Treasure Island – UK release
+DESCRIPTION:Your note: Ridley Scott adventure\n\nTreasure Island\, dir. Rid
+ ley Scott. Owen Cooper\, Hugh Jackman\, Hugh Grant. Sony.\nUK date expecte
+ d (one source) – may move.\n\nVia: Sony Pictures\nStatus: Expected (Exac
+ t day)\nSource: FDA schedule
+URL:FDA schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:recbeESg4PyyHsfSY@uk-film-calendar
@@ -148,6 +303,20 @@ DESCRIPTION:Your note: Eat the rich film by Sam Esmail\n\nPanic Carefully\,
 URL:FDA schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:receNbG0s3NUv5tG9@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Naughty – UK release
+DESCRIPTION:Your note: Olivia Wilde directed comedy\n\nNaughty\, dir. Olivi
+ a Wilde. A mother must find Santa Claus to testify in her divorce hearing.
+  Jennifer Aniston\, Peter Dinklage. Universal.\nUK cinemas – date confir
+ med (a real date\, not a placeholder).\n\nVia: Universal\nStatus: Confirme
+ d (Exact day)\nSource: FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
 UID:recg4JEWSRPzdx5GA@uk-film-calendar
 DTSTAMP:20261216T230907Z
 DTSTART;VALUE=DATE:20270115
@@ -164,6 +333,32 @@ URL:https://filmdistributorsassociation.com/release-schedule/past-present-a
  nd-future-releases/?showYear=2027&showMonth=January
 END:VEVENT
 BEGIN:VEVENT
+UID:recgwoQMJZdFTqK5S@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Decline of F*cking Western Civilization – UK release (da
+ te TBC)
+DESCRIPTION:Your note: Comedy with a great title that has me intrigued.\n\n
+ The Decline of F*cking Western Civilization\, dir. Gregg Araki. 'Election 
+ meets American Beauty'. Ashton Kutcher\, Alison Brie.\nPLACEHOLDER DATE 
+ – still filming.\n\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:rech0t8CNtmtrgMSl@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Mr. Irrelevant – UK release
+DESCRIPTION:Mr. Irrelevant\, dir. Jonathan Levine. True story of the last p
+ ick of the 1983 NFL draft. David Corenswet\, Isabel May\, Michael Shannon.
+  Paramount.\nUK cinemas – date confirmed (a Monday).\n\nVia: Paramount\n
+ Status: Confirmed (Exact day)\nSource: FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
 UID:rech9dMxcvvoiXbNG@uk-film-calendar
 DTSTAMP:20261217T070530Z
 DTSTART;VALUE=DATE:20271001
@@ -175,6 +370,30 @@ DESCRIPTION:Your note: JJ Abrams\n\nThe Great Beyond\, dir. J.J. Abrams. A
  na Ortega\, Emma Mackey\, Samuel L. Jackson.\n\nStatus: Confirmed (Exact d
  ay)\nSource: FDA schedule + TMDB GB
 URL:FDA schedule + TMDB GB
+END:VEVENT
+BEGIN:VEVENT
+UID:reciWM8xwJlTjDyZf@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Enemies – UK release (date TBC)
+DESCRIPTION:Your note: Austin Butler and Jeremy Allen White crime thriller 
+ from A24\n\nEnemies\, dir. Henry Dunham. A hitman and the detective on his
+  trail. Anna Sawai. A24.\nPLACEHOLDER DATE.\n\nStatus: Expected (Year only
+  (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:reciuZG5DXOphbMDo@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 The Riders – UK release (date TBC)
+DESCRIPTION:Your note: Edward Berger follow-up to Conclave and Ballad Of A 
+ Small Player\n\nThe Riders\, dir. Edward Berger. Brad Pitt searches Europe
+  for his vanished wife. Julianne Nicholson.\nPLACEHOLDER DATE.\n\nStatus: 
+ Expected (Year only (placeholder 1 Dec))
 END:VEVENT
 BEGIN:VEVENT
 UID:recloou1qmVUgtGO0@uk-film-calendar
@@ -191,6 +410,31 @@ DESCRIPTION:Your note: Christopher McQ / Denzel Washington gritty flick\n\n
  hington Christopher McQuarrie Thriller')
 URL:FDA schedule (as 'Unt. Denzel Washington Christopher McQuarrie Thriller
  ')
+END:VEVENT
+BEGIN:VEVENT
+UID:recsCOXBUbBnNcewe@uk-film-calendar
+DTSTAMP:20261219T204220Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+TRANSP:TRANSPARENT
+SUMMARY:🎬 A Colt Is My Passport – UK release (date TBC)
+DESCRIPTION:Your note: New action flick from Gareth Evans. No more needs to
+  be said.\n\nA Colt Is My Passport\, dir. Gareth Evans. A Vietnam vet turn
+ ed hitman on the run. Tim Roth.\nPLACEHOLDER DATE.\n\nStatus: Expected (Ye
+ ar only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:rectSKC9aem39x2Ga@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Artificial – UK release
+DESCRIPTION:Artificial\, dir. Luca Guadagnino. The 2023 OpenAI boardroom cr
+ isis. Andrew Garfield\, Yura Borisov\, Jason Schwartzman. NEON.\nUK cinema
+ s – date confirmed.\n\nVia: NEON\nStatus: Confirmed (Exact day)\nSource:
+  FDA schedule + TMDB GB
+URL:FDA schedule + TMDB GB
 END:VEVENT
 BEGIN:VEVENT
 UID:recuzq7tG2sg8rUU0@uk-film-calendar
@@ -231,6 +475,21 @@ DESCRIPTION:Your note: New Scorcese film with Leo and J-Law.\n\nWhat Happen
  aprio\, Jennifer Lawrence and Mads Mikkelsen. Apple.\nPLACEHOLDER DATE –
   2027 release expected\, not announced yet.\n\nVia: Apple (cinema and/or A
  pple TV TBC)\nStatus: Expected (Year only (placeholder 1 Dec))
+END:VEVENT
+BEGIN:VEVENT
+UID:recwawnkDGaPtmhMD@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+TRANSP:TRANSPARENT
+SUMMARY:🎬 Thasnagar (working title\, Daniels) – UK release
+DESCRIPTION:Your note: New sci-fi from The Daniels brothers.\n\nUntitled Da
+ niels film\, dir. Daniel Kwan & Daniel Scheinert. Time travel across the 1
+ 980s and today. Matt Damon\, Sandra Oh\, Charles Melton. Universal.\nUK da
+ te expected (one source).\n\nVia: Universal Pictures\nStatus: Expected (Ex
+ act day)\nSource: FDA schedule (as 'An Untitled Event Film Directed By Dan
+ iels')
+URL:FDA schedule (as 'An Untitled Event Film Directed By Daniels')
 END:VEVENT
 BEGIN:VEVENT
 UID:recyJBUPMEastLDii@uk-film-calendar

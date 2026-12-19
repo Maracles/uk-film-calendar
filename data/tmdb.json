@@ -1,0 +1,914 @@
+{
+ "checked": "2026-12-19",
+ "films": {
+  "1117319": {
+   "airtable_title": "What Happens at Night",
+   "tmdb_title": "What Happens at Night",
+   "release_dates": {}
+  },
+  "1139422": {
+   "airtable_title": "The Riders",
+   "tmdb_title": "The Riders",
+   "release_dates": {}
+  },
+  "1215281": {
+   "airtable_title": "Naughty",
+   "tmdb_title": "Naughty",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-12-01",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-11-05",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1221973": {
+   "airtable_title": "Ocean's prequel (untitled)",
+   "tmdb_title": "Untitled Ocean's Prequel",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-06-25",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1287116": {
+   "airtable_title": "The Bookie & the Bruiser",
+   "tmdb_title": "The Bookie & the Bruiser",
+   "release_dates": {}
+  },
+  "1288211": {
+   "airtable_title": "The Great Beyond",
+   "tmdb_title": "The Great Beyond",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-10-01",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-10-01",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1372443": {
+   "airtable_title": "Mr. Irrelevant",
+   "tmdb_title": "Mr. Irrelevant",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-02-15",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-12-25",
+      "type": "theatrical",
+      "note": ""
+     },
+     {
+      "date": "2026-12-07",
+      "type": "premiere",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1391239": {
+   "airtable_title": "The Debut",
+   "tmdb_title": "The Debut",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-01-15",
+      "type": "theatrical",
+      "note": ""
+     },
+     {
+      "date": "2026-10-18",
+      "type": "premiere",
+      "note": "BFI London Film Festival"
+     },
+     {
+      "date": "2026-10-24",
+      "type": "premiere",
+      "note": "Bath Film Festival"
+     },
+     {
+      "date": "2026-11-08",
+      "type": "premiere",
+      "note": "Leeds International Film Festival"
+     },
+     {
+      "date": "2026-11-12",
+      "type": "premiere",
+      "note": "International Film Festival Glasgow"
+     },
+     {
+      "date": "2026-10-30",
+      "type": "premiere",
+      "note": "Cambridge Film Festival / Cheltenham Film Festival"
+     },
+     {
+      "date": "2026-11-07",
+      "type": "premiere",
+      "note": "CINECITY Brighton Film Festival"
+     },
+     {
+      "date": "2026-11-19",
+      "type": "premiere",
+      "note": "Inverness Film Festival"
+     },
+     {
+      "date": "2026-11-21",
+      "type": "premiere",
+      "note": "Cornwall Film Festival"
+     },
+     {
+      "date": "2026-11-27",
+      "type": "premiere",
+      "note": "King's Lynn Film Festival"
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-12-11",
+      "type": "limited",
+      "note": ""
+     },
+     {
+      "date": "2026-10-07",
+      "type": "premiere",
+      "note": "New York Film Festival"
+     },
+     {
+      "date": "2026-09-05",
+      "type": "premiere",
+      "note": "Telluride Film Festival"
+     },
+     {
+      "date": "2026-10-11",
+      "type": "premiere",
+      "note": "Mill Valley Film Festival"
+     },
+     {
+      "date": "2026-10-09",
+      "type": "premiere",
+      "note": "Hamptons International Film Festival"
+     },
+     {
+      "date": "2026-10-14",
+      "type": "premiere",
+      "note": "Woodstock Film Festival / San Diego International Film Festival"
+     },
+     {
+      "date": "2026-10-20",
+      "type": "premiere",
+      "note": "Chicago International Film Festival"
+     },
+     {
+      "date": "2026-10-15",
+      "type": "premiere",
+      "note": "Middleburg Film Festival"
+     },
+     {
+      "date": "2026-10-18",
+      "type": "premiere",
+      "note": "Heartland Film Festival"
+     },
+     {
+      "date": "2026-10-17",
+      "type": "premiere",
+      "note": "Orcas Island Film Festival"
+     },
+     {
+      "date": "2026-10-28",
+      "type": "premiere",
+      "note": "Hawai'i International Film Festival"
+     },
+     {
+      "date": "2026-10-24",
+      "type": "premiere",
+      "note": "Montclair Film Festival / Denver Film Festival"
+     },
+     {
+      "date": "2026-10-21",
+      "type": "premiere",
+      "note": "Virginia Film Festival"
+     },
+     {
+      "date": "2026-10-29",
+      "type": "premiere",
+      "note": "IFFBoston Fall Focus / Miami Film Festival GEMS / Austin Film Festival"
+     },
+     {
+      "date": "2026-10-27",
+      "type": "premiere",
+      "note": "SCAD Savannah Film Festival"
+     },
+     {
+      "date": "2026-10-25",
+      "type": "premiere",
+      "note": "New Orleans Film Festival / Philadelphia Film Festival"
+     },
+     {
+      "date": "2026-11-07",
+      "type": "premiere",
+      "note": "Coronado Island Film Festival"
+     },
+     {
+      "date": "2026-09-18",
+      "type": "premiere",
+      "note": "Telluride at Dartmouth Film Festival"
+     },
+     {
+      "date": "2026-11-15",
+      "type": "premiere",
+      "note": "St. Louis International Film Festival"
+     },
+     {
+      "date": "2026-10-10",
+      "type": "premiere",
+      "note": "Houston Cinema Arts Festival"
+     },
+     {
+      "date": "2026-11-06",
+      "type": "premiere",
+      "note": "Lone Star Film Festival"
+     },
+     {
+      "date": "2026-11-21",
+      "type": "premiere",
+      "note": "Key West Film Festival"
+     },
+     {
+      "date": "2026-12-02",
+      "type": "premiere",
+      "note": "Sun Valley Film Festival"
+     },
+     {
+      "date": "2026-12-25",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1397972": {
+   "airtable_title": "Panic Carefully",
+   "tmdb_title": "Panic Carefully",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-04-09",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1402029": {
+   "airtable_title": "The Origin of the World",
+   "tmdb_title": "The Origin of the World",
+   "release_dates": {}
+  },
+  "1422041": {
+   "airtable_title": "La Bola Negra",
+   "tmdb_title": "LA BOLA NEGRA",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2026-10-08",
+      "type": "premiere",
+      "note": "BFI London Film Festival"
+     },
+     {
+      "date": "2026-11-06",
+      "type": "theatrical",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "type": "premiere",
+      "note": "Leeds International Film Festival / Cheltenham Film Festival"
+     },
+     {
+      "date": "2026-10-26",
+      "type": "premiere",
+      "note": "Cambridge Film Festival"
+     },
+     {
+      "date": "2026-11-11",
+      "type": "premiere",
+      "note": "French Film Festival UK"
+     },
+     {
+      "date": "2026-11-17",
+      "type": "premiere",
+      "note": "Cornwall Film Festival"
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-10-16",
+      "type": "limited",
+      "note": "Los Angeles, California / New York City, New York"
+     },
+     {
+      "date": "2026-12-02",
+      "type": "digital",
+      "note": "Netflix"
+     },
+     {
+      "date": "2026-09-17",
+      "type": "premiere",
+      "note": "Reeling - The Chicago LGBTQ+ International Film Festival"
+     },
+     {
+      "date": "2026-09-05",
+      "type": "premiere",
+      "note": "Telluride Film Festival"
+     },
+     {
+      "date": "2026-10-15",
+      "type": "premiere",
+      "note": "NewFest / San Diego International Film Festival / OUTshine LGBTQ+ Film Festival"
+     },
+     {
+      "date": "2026-10-04",
+      "type": "premiere",
+      "note": "Mill Valley Film Festival / CineFest Latino Boston Film Festival / Out On Film: Atlanta's LGBTQ+ Film Festival"
+     },
+     {
+      "date": "2026-10-30",
+      "type": "limited",
+      "note": "Limited expansion"
+     },
+     {
+      "date": "2026-10-10",
+      "type": "premiere",
+      "note": "Hamptons International Film Festival"
+     },
+     {
+      "date": "2026-10-17",
+      "type": "premiere",
+      "note": "Heartland Film Festival / Montclair Film Festival / Philadelphia Film Festival"
+     },
+     {
+      "date": "2026-10-07",
+      "type": "premiere",
+      "note": "MSP Cine Latino Film Festival / Bend Film Festival"
+     },
+     {
+      "date": "2026-10-18",
+      "type": "premiere",
+      "note": "Newport Beach Film Festival"
+     },
+     {
+      "date": "2026-10-23",
+      "type": "premiere",
+      "note": "Twin Cities Film Festival"
+     },
+     {
+      "date": "2026-10-14",
+      "type": "premiere",
+      "note": "Orcas Island Film Festival"
+     },
+     {
+      "date": "2026-10-16",
+      "type": "premiere",
+      "note": "Santa Fe International Film Festival / Middleburg Film Festival"
+     },
+     {
+      "date": "2026-10-30",
+      "type": "premiere",
+      "note": "Hawai'i International Film Festival"
+     },
+     {
+      "date": "2026-10-24",
+      "type": "premiere",
+      "note": "Virginia Film Festival / Refocus Film Festival / SCAD Savannah Film Festival / New Orleans Film Festival"
+     },
+     {
+      "date": "2026-10-26",
+      "type": "premiere",
+      "note": "Denver Film Festival"
+     },
+     {
+      "date": "2026-11-06",
+      "type": "theatrical",
+      "note": ""
+     },
+     {
+      "date": "2026-11-01",
+      "type": "premiere",
+      "note": "Miami Film Festival GEMS"
+     },
+     {
+      "date": "2026-11-02",
+      "type": "premiere",
+      "note": "Centre Film Festival"
+     },
+     {
+      "date": "2026-11-29",
+      "type": "premiere",
+      "note": "MoMA - The Contenders"
+     },
+     {
+      "date": "2027-01-07",
+      "type": "premiere",
+      "note": "Palm Springs International Film Festival"
+     }
+    ]
+   }
+  },
+  "1433601": {
+   "airtable_title": "Straight Circle",
+   "tmdb_title": "Straight Circle",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2025-10-17",
+      "type": "premiere",
+      "note": "BFI London Film Festival"
+     },
+     {
+      "date": "2027-01-15",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2025-10-24",
+      "type": "premiere",
+      "note": "AFI Fest "
+     },
+     {
+      "date": "2025-10-31",
+      "type": "premiere",
+      "note": "Denver Film Festival "
+     },
+     {
+      "date": "2026-12-11",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1440766": {
+   "airtable_title": "Deep Cuts",
+   "tmdb_title": "Deep Cuts",
+   "release_dates": {}
+  },
+  "1442761": {
+   "airtable_title": "Slayground",
+   "tmdb_title": "Slayground",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-01-29",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-01-29",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1453197": {
+   "airtable_title": "Enemies",
+   "tmdb_title": "Enemies",
+   "release_dates": {}
+  },
+  "1457866": {
+   "airtable_title": "The Further Mis-Adventures of Cliff Booth",
+   "tmdb_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2026-12-23",
+      "type": "digital",
+      "note": "Netflix"
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-12-23",
+      "type": "digital",
+      "note": "Netflix"
+     },
+     {
+      "date": "2026-11-25",
+      "type": "limited",
+      "note": "IMAX / 35mm at the Paris Theater (New York City, New York)"
+     },
+     {
+      "date": "2026-12-11",
+      "type": "limited",
+      "note": "35mm at the Egyptian Theatre (Hollywood, California)"
+     },
+     {
+      "date": "2026-11-16",
+      "type": "premiere",
+      "note": "Los Angeles, California"
+     }
+    ]
+   }
+  },
+  "1481448": {
+   "airtable_title": "Somewhere Out There",
+   "tmdb_title": "Somewhere Out There",
+   "release_dates": {}
+  },
+  "1484467": {
+   "airtable_title": "Sacrifice (working title)",
+   "tmdb_title": "Sacrifice",
+   "release_dates": {}
+  },
+  "1492198": {
+   "airtable_title": "Artificial",
+   "tmdb_title": "Artificial",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2026-10-11",
+      "type": "premiere",
+      "note": "BFI London Film Festival"
+     },
+     {
+      "date": "2027-01-22",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-10-05",
+      "type": "premiere",
+      "note": "New York Film Festival"
+     },
+     {
+      "date": "2026-12-25",
+      "type": "limited",
+      "note": ""
+     },
+     {
+      "date": "2027-01-08",
+      "type": "theatrical",
+      "note": ""
+     },
+     {
+      "date": "2026-11-17",
+      "type": "premiere",
+      "note": "San Francisco, California "
+     },
+     {
+      "date": "2026-12-06",
+      "type": "premiere",
+      "note": "Sun Valley Film Festival"
+     }
+    ]
+   }
+  },
+  "1493240": {
+   "airtable_title": "Gold Mountain",
+   "tmdb_title": "Gold Mountain",
+   "release_dates": {}
+  },
+  "1496248": {
+   "airtable_title": "A Colt Is My Passport",
+   "tmdb_title": "A Colt Is My Passport",
+   "release_dates": {}
+  },
+  "1500229": {
+   "airtable_title": "Alone at Dawn",
+   "tmdb_title": "Alone at Dawn",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-12-25",
+      "type": "limited",
+      "note": ""
+     },
+     {
+      "date": "2028-01-14",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1538228": {
+   "airtable_title": "Kockroach",
+   "tmdb_title": "Kockroach",
+   "release_dates": {}
+  },
+  "1540936": {
+   "airtable_title": "Anything but Ghosts",
+   "tmdb_title": "Anything but Ghosts",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-05-07",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1543467": {
+   "airtable_title": "Lizard Music",
+   "tmdb_title": "Lizard Music",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2028-02-04",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-12-25",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1572533": {
+   "airtable_title": "King Snake",
+   "tmdb_title": "King Snake",
+   "release_dates": {}
+  },
+  "1575924": {
+   "airtable_title": "My Darling California",
+   "tmdb_title": "My Darling California",
+   "release_dates": {}
+  },
+  "1585239": {
+   "airtable_title": "Club Kid",
+   "tmdb_title": "Club Kid",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2026-10-17",
+      "type": "premiere",
+      "note": "BFI London Film Festival"
+     },
+     {
+      "date": "2026-11-14",
+      "type": "premiere",
+      "note": "CINECITY Brighton Film Festival"
+     },
+     {
+      "date": "2027-01-08",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2026-11-06",
+      "type": "limited",
+      "note": ""
+     },
+     {
+      "date": "2026-10-03",
+      "type": "premiere",
+      "note": "New York Film Festival"
+     },
+     {
+      "date": "2026-09-04",
+      "type": "premiere",
+      "note": "Telluride Film Festival"
+     },
+     {
+      "date": "2026-10-14",
+      "type": "premiere",
+      "note": "Chicago International Film Festival"
+     },
+     {
+      "date": "2026-10-08",
+      "type": "premiere",
+      "note": "Hamptons International Film Festival"
+     },
+     {
+      "date": "2026-10-16",
+      "type": "premiere",
+      "note": "Woodstock Film Festival / Middleburg Film Festival / Philadelphia Film Festival"
+     },
+     {
+      "date": "2026-10-23",
+      "type": "premiere",
+      "note": "NewFest / Hawai'i International Film Festival"
+     },
+     {
+      "date": "2026-10-17",
+      "type": "premiere",
+      "note": "Montclair Film Festival"
+     },
+     {
+      "date": "2026-10-22",
+      "type": "premiere",
+      "note": "Virginia Film Festival"
+     },
+     {
+      "date": "2026-10-10",
+      "type": "premiere",
+      "note": "IFFBoston Fall Focus"
+     },
+     {
+      "date": "2026-10-25",
+      "type": "premiere",
+      "note": "SCAD Savannah Film Festival / New Orleans Film Festival"
+     },
+     {
+      "date": "2026-10-29",
+      "type": "premiere",
+      "note": "Denver Film Festival"
+     },
+     {
+      "date": "2026-11-14",
+      "type": "premiere",
+      "note": "St. Louis International Film Festival"
+     },
+     {
+      "date": "2026-11-05",
+      "type": "premiere",
+      "note": "Miami Film Festival GEMS"
+     },
+     {
+      "date": "2026-11-02",
+      "type": "premiere",
+      "note": "Austin Film Festival"
+     },
+     {
+      "date": "2026-11-19",
+      "type": "premiere",
+      "note": "Key West Film Festival"
+     },
+     {
+      "date": "2026-11-13",
+      "type": "limited",
+      "note": "Limited expansion"
+     },
+     {
+      "date": "2026-12-22",
+      "type": "digital",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1635108": {
+   "airtable_title": "They Know",
+   "tmdb_title": "They Know",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-04-16",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1651461": {
+   "airtable_title": "Thasnagar (working title)",
+   "tmdb_title": "Untitled Daniels Event Film",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-11-19",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1710881": {
+   "airtable_title": "Treasure Island",
+   "tmdb_title": "Treasure Island",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-11-11",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "1742558": {
+   "airtable_title": "Poor Clare",
+   "tmdb_title": "Poor Clare",
+   "release_dates": {}
+  },
+  "1771800": {
+   "airtable_title": "The Decline of F*cking Western Civilization",
+   "tmdb_title": "The Decline of F*cking Western Civilization",
+   "release_dates": {}
+  },
+  "1802866": {
+   "airtable_title": "Compassionate Release",
+   "tmdb_title": "Compassionate Release",
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-10-01",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "532652": {
+   "airtable_title": "The Resurrection of the Christ: Part One",
+   "tmdb_title": "The Resurrection of the Christ: Part One",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-05-06",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-05-06",
+      "type": "theatrical",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "701244": {
+   "airtable_title": "The Take",
+   "tmdb_title": "The Take",
+   "release_dates": {
+    "GB": [
+     {
+      "date": "2027-01-15",
+      "type": "digital",
+      "note": "Netflix"
+     }
+    ],
+    "US": [
+     {
+      "date": "2027-01-15",
+      "type": "digital",
+      "note": "Netflix"
+     },
+     {
+      "date": "2027-01-15",
+      "type": "limited",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "829202": {
+   "airtable_title": "Ally",
+   "tmdb_title": "Ally",
+   "release_dates": {}
+  },
+  "896707": {
+   "airtable_title": "The Entertainment System Is Down",
+   "tmdb_title": "The Entertainment System Is Down",
+   "release_dates": {}
+  },
+  "920708": {
+   "airtable_title": "Vāranāsi",
+   "tmdb_title": "Vāranāsi",
+   "release_dates": {}
+  }
+ }
+}

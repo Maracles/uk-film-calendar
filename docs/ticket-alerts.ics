@@ -8,47 +8,4 @@ X-WR-CALNAME:⏰ UK Film – Ticket alerts
 X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-BEGIN:VEVENT
-UID:recBp5lkFrb8KUbBe@uk-film-calendar
-DTSTAMP:20261219T202439Z
-DTSTART:20261219T203900Z
-DTEND:20261219T210900Z
-SUMMARY:⏰ TEST 3 – reminder check (not a real ticket sale)
-DESCRIPTION:TEST ALERT – not a real ticket sale.\n\nIf you got a notifica
- tion at 20:39\, ticket alerts work.\n\nStatus: Expected
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏰ TEST 3 – reminder check (not a real ticket sale)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:recaoaNLMNtSm0Grh@uk-film-calendar
-DTSTAMP:20261219T200310Z
-DTSTART:20261219T201400Z
-DTEND:20261219T204400Z
-SUMMARY:⏰ TEST 2 – reminder check (not a real ticket sale)
-DESCRIPTION:TEST ALERT – not a real ticket sale.\n\nIf you got a notifica
- tion at 20:14\, ticket alerts work.\n\nStatus: Expected
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏰ TEST 2 – reminder check (not a real ticket sale)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rechZJEOE2vnDKI6s@uk-film-calendar
-DTSTAMP:20261216T222302Z
-DTSTART:20261217T072500Z
-DTEND:20261217T075500Z
-SUMMARY:⏰ TEST – reminder check (not a real ticket sale)
-DESCRIPTION:TEST ALERT – not a real ticket sale.\n\nIf you got a notifica
- tion for this at 07:25\, ticket alerts work. Tell Claude and it will delet
- e this.\n\nWhere: Picturehouse Central\nStatus: Expected (Exact day)
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏰ TEST – reminder check (not a real ticket sale)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

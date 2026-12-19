@@ -23,4 +23,18 @@ DESCRIPTION:Your note: you wanted the Netflix UK streaming premiere.\n\nThe
  rce: https://www.themoviedb.org/movie/1457866/releases
 URL:https://www.themoviedb.org/movie/1457866/releases
 END:VEVENT
+BEGIN:VEVENT
+UID:recQA3sN0esMALZuJ@uk-film-calendar
+DTSTAMP:20261219T204219Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:📺 The Take – Netflix UK
+DESCRIPTION:Your note: Netflix heist thriller with Denzel Washington and Ro
+ bert Pattinson\n\nThe Take\, dir. Fernando Meirelles. A guard\, a teller a
+ nd a master thief play a deadly game of double-crosses. Daisy Edgar-Jones.
+ \nStreaming on Netflix UK – expected (one source).\n\nVia: Netflix\nStat
+ us: Expected (Exact day)\nSource: TMDB GB (digital)
+URL:TMDB GB (digital)
+END:VEVENT
 END:VCALENDAR
