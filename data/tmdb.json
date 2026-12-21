@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "films": {
   "1117319": {
    "airtable_title": "What Happens at Night",
@@ -326,6 +326,11 @@
       "date": "2026-11-17",
       "type": "premiere",
       "note": "Cornwall Film Festival"
+     },
+     {
+      "date": "2027-03-22",
+      "type": "physical",
+      "note": "4k Ultra HD / Blu-ray / DVD"
      }
     ],
     "US": [
