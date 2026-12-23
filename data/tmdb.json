@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "films": {
   "1117319": {
    "airtable_title": "What Happens at Night",
@@ -47,7 +47,15 @@
   "1287116": {
    "airtable_title": "The Bookie & the Bruiser",
    "tmdb_title": "The Bookie & the Bruiser",
-   "release_dates": {}
+   "release_dates": {
+    "US": [
+     {
+      "date": "2027-09-10",
+      "type": "premiere",
+      "note": ""
+     }
+    ]
+   }
   },
   "1288211": {
    "airtable_title": "The Great Beyond",
@@ -592,7 +600,7 @@
      {
       "date": "2026-11-17",
       "type": "premiere",
-      "note": "San Francisco, California "
+      "note": "San Francisco, California"
      },
      {
       "date": "2026-12-06",
