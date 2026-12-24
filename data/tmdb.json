@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "films": {
   "1117319": {
    "airtable_title": "What Happens at Night",
@@ -47,15 +47,7 @@
   "1287116": {
    "airtable_title": "The Bookie & the Bruiser",
    "tmdb_title": "The Bookie & the Bruiser",
-   "release_dates": {
-    "US": [
-     {
-      "date": "2027-09-10",
-      "type": "premiere",
-      "note": ""
-     }
-    ]
-   }
+   "release_dates": {}
   },
   "1288211": {
    "airtable_title": "The Great Beyond",
@@ -529,6 +521,11 @@
       "date": "2026-12-23",
       "type": "digital",
       "note": "Netflix"
+     },
+     {
+      "date": "2026-11-25",
+      "type": "limited",
+      "note": "IMAX"
      }
     ],
     "US": [
