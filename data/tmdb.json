@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "films": {
   "1117319": {
    "airtable_title": "What Happens at Night",
@@ -644,6 +644,13 @@
    "airtable_title": "Anything but Ghosts",
    "tmdb_title": "Anything but Ghosts",
    "release_dates": {
+    "GB": [
+     {
+      "date": "2027-05-07",
+      "type": "theatrical",
+      "note": ""
+     }
+    ],
     "US": [
      {
       "date": "2027-05-07",
