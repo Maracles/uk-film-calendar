@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-04",
-  "title": "Just Look Up",
-  "distributor": "Guest House Productions",
-  "director": "Betsy Hershey, Emma Wall",
-  "locations": "Less than 25"
+  "title": "The Cat In The Hat",
+  "distributor": "Warner Bros.",
+  "director": "",
+  "locations": "300+"
  },
  {
   "date": "2026-12-04",
@@ -57,6 +57,13 @@
  },
  {
   "date": "2026-12-04",
+  "title": "Just Look Up",
+  "distributor": "Guest House Productions",
+  "director": "Betsy Hershey, Emma Wall",
+  "locations": "Less than 25"
+ },
+ {
+  "date": "2026-12-04",
   "title": "Maverick: The Epic Adventures of David Lean",
   "distributor": "MetFilm Distribution",
   "director": "Barnaby Thompson",
@@ -71,13 +78,6 @@
  },
  {
   "date": "2026-12-04",
-  "title": "Behemoth!",
-  "distributor": "Walt Disney",
-  "director": "Tony Gilroy",
-  "locations": "300+"
- },
- {
-  "date": "2026-12-04",
   "title": "Maatrubhumi: May War Rest In Peace",
   "distributor": "Zee Studios International",
   "director": "",
@@ -85,17 +85,17 @@
  },
  {
   "date": "2026-12-04",
-  "title": "Spider-man: “Brand New” Brand New Day",
-  "distributor": "Sony Pictures",
-  "director": "",
-  "locations": ""
+  "title": "Behemoth!",
+  "distributor": "Walt Disney",
+  "director": "Tony Gilroy",
+  "locations": "300+"
  },
  {
   "date": "2026-12-04",
-  "title": "The Cat In The Hat",
-  "distributor": "Warner Bros.",
+  "title": "I See Buildings Fall Like Lightning",
+  "distributor": "Curzon",
   "director": "",
-  "locations": "300+"
+  "locations": ""
  },
  {
   "date": "2026-12-04",
@@ -113,17 +113,17 @@
  },
  {
   "date": "2026-12-04",
-  "title": "Przepis Na Swieta (The Perfect Holiday Recipe)",
-  "distributor": "MAGNETES PICTURES",
-  "director": "",
-  "locations": ""
- },
- {
-  "date": "2026-12-04",
   "title": "Violent Night 2",
   "distributor": "Universal Pictures",
   "director": "Tommy Wirkola",
   "locations": "300+"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Przepis Na Swieta (The Perfect Holiday Recipe)",
+  "distributor": "MAGNETES PICTURES",
+  "director": "",
+  "locations": ""
  },
  {
   "date": "2026-12-04",
@@ -134,8 +134,8 @@
  },
  {
   "date": "2026-12-04",
-  "title": "I See Buildings Fall Like Lightning",
-  "distributor": "Curzon",
+  "title": "Spider-man: “Brand New” Brand New Day",
+  "distributor": "Sony Pictures",
   "director": "",
   "locations": ""
  },
@@ -162,13 +162,6 @@
  },
  {
   "date": "2026-12-11",
-  "title": "Once Upon a Time in Harlem",
-  "distributor": "NEON",
-  "director": "David Greaves",
-  "locations": "Less than 25"
- },
- {
-  "date": "2026-12-11",
   "title": "Kabhi Khushi Kabhie Gham…",
   "distributor": "Moviegoers Entertainment",
   "director": "",
@@ -176,10 +169,52 @@
  },
  {
   "date": "2026-12-11",
+  "title": "An Eye For An Eye",
+  "distributor": "Journeyman Pictures",
+  "director": "Tanaz Eshaghian and Farzad Jafari",
+  "locations": ""
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Once Upon a Time in Harlem",
+  "distributor": "NEON",
+  "director": "David Greaves",
+  "locations": "Less than 25"
+ },
+ {
+  "date": "2026-12-11",
   "title": "Jean-Michel Basquiat",
   "distributor": "NETFLIX",
   "director": "Quinn Whitney Wilson and Viridiana Lieberman",
   "locations": "Less than 25"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Tutu",
+  "distributor": "Dogwoof",
+  "director": "Sam Pollard",
+  "locations": "25+"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Persona",
+  "distributor": "BFI Distribution",
+  "director": "Ingmar Bergman",
+  "locations": "Less than 25"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Onslaught",
+  "distributor": "Universal Pictures",
+  "director": "",
+  "locations": "25+"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Mārama",
+  "distributor": "Vertigo Releasing",
+  "director": "Taratoa Stappard",
+  "locations": ""
  },
  {
   "date": "2026-12-11",
@@ -196,53 +231,11 @@
   "locations": "25+"
  },
  {
-  "date": "2026-12-11",
-  "title": "Mārama",
-  "distributor": "Vertigo Releasing",
-  "director": "Taratoa Stappard",
-  "locations": ""
- },
- {
-  "date": "2026-12-11",
-  "title": "Onslaught",
-  "distributor": "Universal Pictures",
-  "director": "",
-  "locations": "25+"
- },
- {
-  "date": "2026-12-11",
-  "title": "Persona",
-  "distributor": "BFI Distribution",
-  "director": "Ingmar Bergman",
-  "locations": "Less than 25"
- },
- {
-  "date": "2026-12-11",
-  "title": "Tutu",
-  "distributor": "Dogwoof",
-  "director": "Sam Pollard",
-  "locations": "25+"
- },
- {
-  "date": "2026-12-11",
-  "title": "An Eye For An Eye",
-  "distributor": "Journeyman Pictures",
-  "director": "Tanaz Eshaghian and Farzad Jafari",
-  "locations": ""
- },
- {
   "date": "2026-12-16",
   "title": "Avengers: Doomsday",
   "distributor": "Walt Disney",
   "director": "Anthony and Joe Russo",
   "locations": "300+"
- },
- {
-  "date": "2026-12-18",
-  "title": "Timmy Time: Timmy’s Christmas Surprise",
-  "distributor": "Park Circus",
-  "director": "Liz Whitaker",
-  "locations": "25+"
  },
  {
   "date": "2026-12-18",
@@ -257,6 +250,13 @@
   "distributor": "Warner Bros.",
   "director": "",
   "locations": "300+"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Timmy Time: Timmy’s Christmas Surprise",
+  "distributor": "Park Circus",
+  "director": "Liz Whitaker",
+  "locations": "25+"
  },
  {
   "date": "2026-12-23",
@@ -285,6 +285,27 @@
   "distributor": "Paramount",
   "director": "John Rice",
   "locations": "300+"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "King",
+  "distributor": "RFT Films Ltd",
+  "director": "",
+  "locations": ""
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Athimanoharam",
+  "distributor": "TGS Cinemas Limited",
+  "director": "",
+  "locations": ""
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Dada",
+  "distributor": "Prathyangira Cinemas",
+  "director": "",
+  "locations": ""
  },
  {
   "date": "2027-01-01",
